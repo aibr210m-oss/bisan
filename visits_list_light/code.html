@@ -1,0 +1,408 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="light"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BESAN WATER — Visits List (Light)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#102A43',
+        'ocean-blue': '#1677D2',
+        'water-cyan': '#20B8D5',
+        'light-primary': '#0E64B8',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCEBFB',
+        'light-on-primary-container': '#083A6E',
+        'light-secondary': '#00738A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D6F4FA',
+        'light-on-secondary-container': '#004654',
+        'light-background': '#F4F8FC',
+        'light-on-background': '#102A43',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#102A43',
+        'light-surface-container-low': '#EEF4FA',
+        'light-surface-container': '#E4EEF7',
+        'light-surface-container-high': '#DAE7F3',
+        'light-on-surface-variant': '#486581',
+        'light-outline': '#627D98',
+        'light-outline-variant': '#D9E2EC',
+        'light-success': '#0E7C47',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#065F46',
+        'light-warning': '#B45309',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#92400E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'dark-primary': '#63B3ED',
+        'dark-on-primary': '#00284D',
+        'dark-primary-container': '#164E87',
+        'dark-on-primary-container': '#E0F2FE',
+        'dark-secondary': '#20B8D5',
+        'dark-on-secondary': '#002B36',
+        'dark-secondary-container': '#0D3B4C',
+        'dark-on-secondary-container': '#A5F3FC',
+        'dark-background': '#0B1220',
+        'dark-on-background': '#F0F4F8',
+        'dark-surface': '#151F30',
+        'dark-on-surface': '#F0F4F8',
+        'dark-surface-container-low': '#101928',
+        'dark-surface-container': '#1B283D',
+        'dark-surface-container-high': '#23334D',
+        'dark-on-surface-variant': '#9FB3C8',
+        'dark-outline': '#829AB1',
+        'dark-outline-variant': '#273852',
+        'dark-success': '#34D399',
+        'dark-on-success': '#022C22',
+        'dark-success-container': '#064E3B',
+        'dark-on-success-container': '#A7F3D0',
+        'dark-warning': '#FBBF24',
+        'dark-on-warning': '#451A03',
+        'dark-warning-container': '#451A03',
+        'dark-on-warning-container': '#FDE68A',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FECACA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-light-background flex flex-col relative pb-28" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- App Header (Shared Shell) -->
+    <header class="sticky top-0 z-20 bg-light-background/95 border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <svg width="22" height="22" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M24 6C24 6 11 20.2 11 29.5C11 36.68 16.82 42.5 24 42.5C31.18 42.5 37 36.68 37 29.5C37 20.2 24 6 24 6Z" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M16.5 30.5C18.5 28.5 21 28.5 24 30.5C27 32.5 29.5 32.5 31.5 30.5" stroke="#20B8D5" stroke-width="3.2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <h1 class="font-headline text-title-lg text-light-on-background leading-tight" data-design-text-token="title-lg">الزيارات</h1>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">متابعة الصيانة والرسوم</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" onclick="toggleEmptyState()" aria-label="تبديل حالة العرض" title="معاينة الحالة الفارغة" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tune</span>
+        </button>
+        <a href="../more-light/MoreLight.html" aria-label="المزيد والإعدادات" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Visit Summary KPIs (2x2) -->
+      <section aria-label="ملخص الزيارات" class="grid grid-cols-2 gap-gutter-sm items-stretch">
+        <article class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">إجمالي الزيارات</span>
+            <span class="font-headline text-headline-md tabular-nums text-light-on-surface" data-design-text-token="headline-md">186</span>
+          </div>
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container text-light-primary shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">engineering</span>
+          </span>
+        </article>
+
+        <article class="bg-light-primary-container/60 border border-light-primary/20 rounded-lg p-gutter-md flex items-center justify-between">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">زيارات اليوم</span>
+            <span class="font-headline text-headline-md tabular-nums text-light-on-primary-container" data-design-text-token="headline-md">6</span>
+          </div>
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary text-light-on-primary shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">today</span>
+          </span>
+        </article>
+
+        <article class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">الزيارات القادمة</span>
+            <span class="font-headline text-headline-md tabular-nums text-light-on-surface" data-design-text-token="headline-md">14</span>
+          </div>
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-secondary-container text-light-on-secondary-container shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">event_upcoming</span>
+          </span>
+        </article>
+
+        <article class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">الزيارات المكتملة</span>
+            <span class="font-headline text-headline-md tabular-nums text-light-success" data-design-text-token="headline-md">162</span>
+          </div>
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-success-container text-light-on-success-container shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+          </span>
+        </article>
+      </section>
+
+      <!-- Search & Practical Filters -->
+      <section aria-label="البحث والتصفية" class="flex flex-col gap-gutter-sm">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="sr-only">بحث في الزيارات</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute right-gutter-md text-light-on-surface-variant text-[20px] pointer-events-none" aria-hidden="true">search</span>
+            <input id="visit-search" type="search" oninput="filterVisits()" placeholder="ابحث باسم العميل أو الجهاز..." class="w-full min-h-[48px] pr-11 pl-gutter-lg py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:outline-none focus:ring-2 focus:ring-ocean-blue focus:border-ocean-blue">
+          </div>
+        </label>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <select id="type-filter" onchange="filterVisits()" aria-label="تصفية حسب نوع الزيارة" class="min-h-10 px-gutter-md rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-sm focus:outline-none focus:ring-2 focus:ring-ocean-blue">
+            <option value="all">كل أنواع الزيارات</option>
+            <option value="maintenance">زيارة صيانة</option>
+            <option value="fee">زيارة رسوم فقط</option>
+          </select>
+          <input type="date" aria-label="تصفية حسب التاريخ" class="min-h-10 px-gutter-md rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-sm tabular-nums focus:outline-none focus:ring-2 focus:ring-ocean-blue">
+        </div>
+
+        <!-- Status Chips -->
+        <div role="tablist" aria-label="حالة الزيارات" class="flex items-center gap-gutter-xs overflow-x-auto pb-gutter-xs">
+          <button type="button" role="tab" aria-selected="true" onclick="setStatusFilter(&#39;all&#39;, this)" class="v-chip shrink-0 px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">جميع الزيارات</button>
+          <button type="button" role="tab" aria-selected="false" onclick="setStatusFilter(&#39;today&#39;, this)" class="v-chip shrink-0 px-gutter-md py-gutter-sm rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">زيارات اليوم</button>
+          <button type="button" role="tab" aria-selected="false" onclick="setStatusFilter(&#39;scheduled&#39;, this)" class="v-chip shrink-0 px-gutter-md py-gutter-sm rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">الزيارات القادمة</button>
+          <button type="button" role="tab" aria-selected="false" onclick="setStatusFilter(&#39;completed&#39;, this)" class="v-chip shrink-0 px-gutter-md py-gutter-sm rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">الزيارات المكتملة</button>
+          <button type="button" role="tab" aria-selected="false" onclick="setStatusFilter(&#39;cancelled&#39;, this)" class="v-chip shrink-0 px-gutter-md py-gutter-sm rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">الزيارات الملغاة</button>
+        </div>
+      </section>
+
+      <!-- Empty Visits State -->
+      <section id="visits-empty" hidden aria-label="لا توجد زيارات" class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+        <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-light-primary-container text-light-on-primary-container">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">event_busy</span>
+        </span>
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">لا توجد زيارات حتى الآن</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">سجل أول زيارة صيانة أو زيارة رسوم فقط للبدء في متابعة العملاء.</p>
+        </div>
+        <a href="../create-visit-customer-light/CreateVisitCustomerLight.html" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-xl py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_task</span>
+          <span>تسجيل زيارة جديدة</span>
+        </a>
+      </section>
+
+      <!-- Visits List -->
+      <section id="visits-list" aria-label="قائمة الزيارات" class="flex flex-col gap-gutter-md">
+
+        <!-- Visit 1: Completed + Partial Payment -->
+        <a href="../visit-details-light/VisitDetailsLight.html" data-status="completed" data-type="maintenance" data-search="أحمد محمود السعيد فلتر المطبخ الرئيسي" class="visit-card bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">أحمد محمود السعيد</h2>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">فلتر المطبخ الرئيسي • زيارة صيانة</span>
+            </div>
+            <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm" data-design-text-token="label-sm">مكتملة</span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">14 ديسمبر 2026</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-title text-title-sm text-light-on-surface tabular-nums" data-design-text-token="title-sm">1,000 ج.م</span>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-light-warning-container text-light-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">مدفوع جزئياً</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Visit 2: In Progress (Today) + Unpaid -->
+        <a href="../visit-details-light/VisitDetailsLight.html" data-status="today" data-type="fee" data-search="سارة عبد الرحمن فلتر 5 مراحل" class="visit-card bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">سارة عبد الرحمن</h2>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">فلتر 5 مراحل • زيارة رسوم فقط</span>
+            </div>
+            <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">قيد التنفيذ</span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">schedule</span>
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">اليوم • 02:30 م</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-title text-title-sm text-light-on-surface tabular-nums" data-design-text-token="title-sm">150 ج.م</span>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm" data-design-text-token="label-sm">غير مدفوع</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Visit 3: Scheduled + Fully Paid -->
+        <a href="../visit-details-light/VisitDetailsLight.html" data-status="scheduled" data-type="maintenance" data-search="شركة النيل للتجارة وحدة تحلية مكتبية" class="visit-card bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">شركة النيل للتجارة</h2>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">وحدة تحلية مكتبية • زيارة صيانة</span>
+            </div>
+            <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">مجدولة</span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">16 ديسمبر 2026</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-title text-title-sm text-light-on-surface tabular-nums" data-design-text-token="title-sm">650 ج.م</span>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm" data-design-text-token="label-sm">مدفوع بالكامل</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Visit 4: Cancelled + Zero Fee -->
+        <a href="../visit-details-light/VisitDetailsLight.html" data-status="cancelled" data-type="maintenance" data-search="هبة فاروق حسن فلتر غرفة المعيشة" class="visit-card bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">هبة فاروق حسن</h2>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">فلتر غرفة المعيشة • زيارة صيانة</span>
+            </div>
+            <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">ملغاة</span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">11 ديسمبر 2026</span>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">0 ج.م (بدون فاتورة)</span>
+          </div>
+        </a>
+      </section>
+    </main>
+
+    <!-- Floating Add Visit Button -->
+    <div class="fixed bottom-24 left-1/2 -translate-x-1/2 w-full max-w-[390px] px-page-margin pointer-events-none z-20 flex justify-end">
+      <a href="../create-visit-customer-light/CreateVisitCustomerLight.html" class="pointer-events-auto inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary shadow-md font-label text-label-lg hover:opacity-95">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_task</span>
+        <span data-design-text-token="label-lg">تسجيل زيارة جديدة</span>
+      </a>
+    </div>
+
+    <!-- Bottom Navigation Bar (5 Sections) -->
+    <nav aria-label="التنقل الرئيسي" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-20 bg-light-surface border-t border-light-outline-variant px-gutter-xs py-gutter-sm">
+      <ul class="grid grid-cols-5 items-center">
+        <li><a href="../home-light/HomeLight.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant"><span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span></span><span class="font-label text-label-sm">الرئيسية</span></a></li>
+        <li><a href="../customers-list-light/CustomersListLight.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant"><span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">group</span></span><span class="font-label text-label-sm">العملاء</span></a></li>
+        <li><a href="VisitsListLight.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary"><span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-primary-container"><span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">engineering</span></span><span class="font-label text-label-sm">الزيارات</span></a></li>
+        <li><a href="../reports-overview-light/ReportsOverviewLight.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant"><span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span></span><span class="font-label text-label-sm">التقارير</span></a></li>
+        <li><a href="../more-light/MoreLight.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant"><span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">grid_view</span></span><span class="font-label text-label-sm">المزيد</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    var activeStatus = 'all';
+    function setStatusFilter(st, btn) {
+      activeStatus = st;
+      document.querySelectorAll('.v-chip').forEach(function(el) {
+        el.setAttribute('aria-selected', 'false');
+        el.className = 'v-chip shrink-0 px-gutter-md py-gutter-sm rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm';
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.className = 'v-chip shrink-0 px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm';
+      filterVisits();
+    }
+    function filterVisits() {
+      var q = (document.getElementById('visit-search').value || '').trim().toLowerCase();
+      var t = document.getElementById('type-filter').value;
+      var visible = 0;
+      document.querySelectorAll('.visit-card').forEach(function(c) {
+        var st = c.getAttribute('data-status');
+        var tp = c.getAttribute('data-type');
+        var hay = (c.getAttribute('data-search') || '').toLowerCase();
+        var show = (activeStatus === 'all' || st === activeStatus) && (t === 'all' || tp === t) && (!q || hay.indexOf(q) !== -1);
+        c.hidden = !show;
+        if (show) visible++;
+      });
+      document.getElementById('visits-list').hidden = visible === 0;
+      document.getElementById('visits-empty').hidden = visible > 0;
+    }
+    function toggleEmptyState() {
+      var list = document.getElementById('visits-list');
+      var empty = document.getElementById('visits-empty');
+      var showEmpty = empty.hidden;
+      empty.hidden = !showEmpty;
+      list.hidden = showEmpty;
+    }
+  </script>
+
+
+</body></html>

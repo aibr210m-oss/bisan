@@ -1,0 +1,457 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BESAN WATER — Home Dashboard (Dark)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#102A43',
+        'ocean-blue': '#1677D2',
+        'water-cyan': '#20B8D5',
+        'light-primary': '#0E64B8',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCEBFB',
+        'light-on-primary-container': '#083A6E',
+        'light-secondary': '#00738A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D6F4FA',
+        'light-on-secondary-container': '#004654',
+        'light-background': '#F4F8FC',
+        'light-on-background': '#102A43',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#102A43',
+        'light-surface-container-low': '#EEF4FA',
+        'light-surface-container': '#E4EEF7',
+        'light-surface-container-high': '#DAE7F3',
+        'light-on-surface-variant': '#486581',
+        'light-outline': '#627D98',
+        'light-outline-variant': '#D9E2EC',
+        'light-success': '#0E7C47',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#065F46',
+        'light-warning': '#B45309',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#92400E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'dark-primary': '#63B3ED',
+        'dark-on-primary': '#00284D',
+        'dark-primary-container': '#164E87',
+        'dark-on-primary-container': '#E0F2FE',
+        'dark-secondary': '#20B8D5',
+        'dark-on-secondary': '#002B36',
+        'dark-secondary-container': '#0D3B4C',
+        'dark-on-secondary-container': '#A5F3FC',
+        'dark-background': '#0B1220',
+        'dark-on-background': '#F0F4F8',
+        'dark-surface': '#151F30',
+        'dark-on-surface': '#F0F4F8',
+        'dark-surface-container-low': '#101928',
+        'dark-surface-container': '#1B283D',
+        'dark-surface-container-high': '#23334D',
+        'dark-on-surface-variant': '#9FB3C8',
+        'dark-outline': '#829AB1',
+        'dark-outline-variant': '#273852',
+        'dark-success': '#34D399',
+        'dark-on-success': '#022C22',
+        'dark-success-container': '#064E3B',
+        'dark-on-success-container': '#A7F3D0',
+        'dark-warning': '#FBBF24',
+        'dark-on-warning': '#451A03',
+        'dark-warning-container': '#451A03',
+        'dark-on-warning-container': '#FDE68A',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FECACA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-dark-background flex flex-col relative pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- App Header (Shared Shell) -->
+    <header class="sticky top-0 z-20 bg-dark-background/95 border-b border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-10 h-10 rounded-md bg-dark-primary-container text-dark-on-primary-container border border-dark-outline-variant flex items-center justify-center shrink-0">
+          <svg width="22" height="22" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M24 6C24 6 11 20.2 11 29.5C11 36.68 16.82 42.5 24 42.5C31.18 42.5 37 36.68 37 29.5C37 20.2 24 6 24 6Z" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M16.5 30.5C18.5 28.5 21 28.5 24 30.5C27 32.5 29.5 32.5 31.5 30.5" stroke="#20B8D5" stroke-width="3.2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">صباح الخير، م. كريم</span>
+          <h1 class="font-headline text-title-lg text-dark-on-background leading-tight" data-design-text-token="title-lg">بيسان ووتر</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" onclick="showPhaseNote(&#39;التنبيهات: 3 مواعيد صيانة مستحقة خلال 48 ساعة&#39;)" aria-label="الإشعارات" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+          <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-dark-error" aria-hidden="true"></span>
+        </button>
+        <a href="../more-dark/MoreDark.html" aria-label="الإعدادات والملف الشخصي" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- Summary Statistics -->
+      <section aria-label="ملخص الأداء" class="flex flex-col gap-gutter-md">
+        <!-- Financial Highlight Row (2 columns) -->
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-surface border border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">إجمالي الإيرادات</span>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-dark-success-container text-dark-on-success-container shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">payments</span>
+              </span>
+            </div>
+            <div class="flex items-baseline gap-gutter-xs">
+              <span class="font-headline text-headline-md tabular-nums text-dark-on-surface" data-design-text-token="headline-md">42,850</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">ج.م</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-surface border border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">المبالغ المستحقة</span>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-dark-warning-container text-dark-on-warning-container shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_balance_wallet</span>
+              </span>
+            </div>
+            <div class="flex items-baseline gap-gutter-xs">
+              <span class="font-headline text-headline-md tabular-nums text-dark-warning" data-design-text-token="headline-md">4,320</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">ج.م</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Operational Metrics Grid (2x2) -->
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <article class="h-full bg-dark-primary-container/50 border border-dark-primary/30 rounded-lg p-gutter-md flex items-center gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-primary text-dark-on-primary shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">today</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-md tabular-nums text-dark-on-primary-container leading-tight" data-design-text-token="headline-md">6</span>
+              <span class="font-label text-label-sm text-dark-on-primary-container" data-design-text-token="label-sm">زيارات اليوم</span>
+            </div>
+          </article>
+
+          <article class="h-full bg-dark-surface border border-dark-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-secondary-container text-dark-on-secondary-container shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_upcoming</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-md tabular-nums text-dark-on-surface leading-tight" data-design-text-token="headline-md">14</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">الزيارات القادمة</span>
+            </div>
+          </article>
+
+          <article class="h-full bg-dark-surface border border-dark-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-surface-container text-dark-primary shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-md tabular-nums text-dark-on-surface leading-tight" data-design-text-token="headline-md">248</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">إجمالي العملاء</span>
+            </div>
+          </article>
+
+          <article class="h-full bg-dark-surface border border-dark-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-surface-container text-dark-secondary shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">water_drop</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-md tabular-nums text-dark-on-surface leading-tight" data-design-text-token="headline-md">312</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">إجمالي الأجهزة</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Quick Actions -->
+      <section aria-label="إجراءات سريعة" class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-sm text-dark-on-background" data-design-text-token="headline-sm">إجراءات سريعة</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="window.location.href=&#39;../create-visit-customer-dark/CreateVisitCustomerDark.html&#39;" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="col-span-2 inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-md rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change hover:opacity-95">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_task</span>
+            <span data-design-text-token="label-lg">تسجيل زيارة</span>
+          </button>
+
+          <button type="button" onclick="window.location.href=&#39;../add-customer-dark/AddCustomerDark.html&#39;" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface border border-dark-outline-variant text-dark-on-surface font-label text-label-md hover:bg-dark-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">person_add</span>
+            <span data-design-text-token="label-md">إضافة عميل</span>
+          </button>
+
+          <button type="button" onclick="window.location.href=&#39;../add-device-dark/AddDeviceDark.html&#39;" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface border border-dark-outline-variant text-dark-on-surface font-label text-label-md hover:bg-dark-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-dark-secondary" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-md">إضافة جهاز</span>
+          </button>
+
+          <button type="button" onclick="window.location.href=&#39;../customers-list-dark/CustomersListDark.html&#39;" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-md hover:bg-dark-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">group</span>
+            <span data-design-text-token="label-md">عرض العملاء</span>
+          </button>
+
+          <button type="button" onclick="window.location.href=&#39;../visits-list-dark/VisitsListDark.html&#39;" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-md hover:bg-dark-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-md">عرض الزيارات</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Upcoming Maintenance -->
+      <section aria-label="الصيانة القادمة" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-dark-on-background" data-design-text-token="headline-sm">الصيانة القادمة</h2>
+          <a href="../visits-list-dark/VisitsListDark.html" class="font-label text-label-md text-dark-primary hover:underline">عرض الكل</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article class="bg-dark-surface border border-dark-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <h3 class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">أحمد محمود السعيد</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">فلتر RO 7 مراحل — المرحلة 1 و 2</p>
+              <div class="flex items-center gap-gutter-xs text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+                <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">15 ديسمبر 2026</span>
+              </div>
+            </div>
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-dark-warning-container text-dark-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">
+              مستحق غداً
+            </span>
+          </article>
+
+          <article class="bg-dark-surface border border-dark-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <h3 class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">سارة عبد الرحمن</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">فلتر 5 مراحل — تغيير الممبرين</p>
+              <div class="flex items-center gap-gutter-xs text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+                <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">16 ديسمبر 2026</span>
+              </div>
+            </div>
+            <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">
+              خلال يومين
+            </span>
+          </article>
+
+          <article class="bg-dark-surface border border-dark-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <h3 class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">شركة النيل للتجارة</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">وحدة تحلية مكتبية — صيانة شاملة</p>
+              <div class="flex items-center gap-gutter-xs text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+                <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">18 ديسمبر 2026</span>
+              </div>
+            </div>
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-dark-success-container text-dark-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+              مجدول
+            </span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Recent Activity -->
+      <section aria-label="آخر النشاطات" class="flex flex-col gap-gutter-md pb-gutter-lg">
+        <h2 class="font-headline text-headline-sm text-dark-on-background" data-design-text-token="headline-sm">آخر النشاطات</h2>
+        <div class="bg-dark-surface border border-dark-outline-variant rounded-lg divide-y divide-dark-outline-variant">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-success-container text-dark-on-success-container shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">تسجيل زيارة صيانة</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">خالد مصطفى — تغيير 3 شمعات</span>
+              </div>
+            </div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant shrink-0" data-design-text-token="label-sm">منذ 25 د</span>
+          </div>
+
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-primary-container text-dark-on-primary-container shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">payments</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">تسجيل دفعة مالية</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">هبة فاروق — 450 ج.م</span>
+              </div>
+            </div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant shrink-0" data-design-text-token="label-sm">منذ ساعتين</span>
+          </div>
+
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-secondary-container text-dark-on-secondary-container shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">water_drop</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">إضافة جهاز جديد</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">طارق حسن — فلتر 7 مراحل</span>
+              </div>
+            </div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant shrink-0" data-design-text-token="label-sm">10:15 ص</span>
+          </div>
+
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container text-dark-on-surface shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">تسجيل عميل جديد</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">محمود إبراهيم — المعادي</span>
+              </div>
+            </div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant shrink-0" data-design-text-token="label-sm">أمس</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Prototype Feedback Toast -->
+    <div id="phase-toast" hidden class="fixed bottom-24 left-1/2 -translate-x-1/2 w-[358px] z-30 bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface px-gutter-lg py-gutter-md rounded-md shadow-md flex items-center justify-between gap-gutter-sm">
+      <span id="phase-toast-text" class="font-body text-body-sm"></span>
+      <button type="button" onclick="document.getElementById(&#39;phase-toast&#39;).hidden = true" class="font-label text-label-sm text-dark-secondary shrink-0">إغلاق</button>
+    </div>
+
+    <!-- Bottom Navigation Bar (5 Sections) -->
+    <nav aria-label="التنقل الرئيسي" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-20 bg-dark-surface border-t border-dark-outline-variant px-gutter-xs py-gutter-sm">
+      <ul class="grid grid-cols-5 items-center">
+        <li>
+          <a href="HomeDark.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-dark-primary">
+            <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-dark-primary-container">
+              <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">الرئيسية</span>
+          </a>
+        </li>
+        <li>
+          <button type="button" onclick="window.location.href=&#39;../customers-list-dark/CustomersListDark.html&#39;" class="w-full flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface">
+            <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">group</span>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">العملاء</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" onclick="window.location.href=&#39;../visits-list-dark/VisitsListDark.html&#39;" class="w-full flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface">
+            <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">engineering</span>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">الزيارات</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" onclick="window.location.href=&#39;../reports-overview-dark/ReportsOverviewDark.html&#39;" class="w-full flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface">
+            <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">التقارير</span>
+          </button>
+        </li>
+        <li>
+          <a href="../more-dark/MoreDark.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface">
+            <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">grid_view</span>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">المزيد</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    function showPhaseNote(msg) {
+      var toast = document.getElementById('phase-toast');
+      document.getElementById('phase-toast-text').textContent = msg;
+      toast.hidden = false;
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(function() { toast.hidden = true; }, 3500);
+    }
+  </script>
+
+
+</body></html>
